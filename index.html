@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+
+    <head>
+        <meta charset="utf-8">
+        <link rel="stylesheet" type="text/css" href="css/style.css">
+        <link rel="stylesheet" href="css/all.css">
+        <link rel="stylesheet" href="css/bootstrap.css">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Frontend Mentor | Browser extensions manager UI</title>
+        
+
+    </head>
+    <body>
+      <div class="fluid-container main-con pt-5">
+      <div class="container d-flex justify-content-between p-3 align-items-center head mb-5 ">
+        <div class="">
+          <img src="assets/images/logo - Copy.svg" alt="" class="logo">
+         
+        </div>
+        
+          <button class="btn mode-btn"><img class="mode-logo" src="assets/images/icon-sun.svg" alt="" class=""></button>
+        
+      </div>
+      <!-- //////////////////////////////////////////////////////// -->
+      <div class="container mb-3 d-lg-flex justify-content-between align-items-center">
+        <h2 class="text-white frist-txt">Extensions List</h2>
+        <div class="nav main_btns">
+          <button class="btn nav-item mr-2 btn1 " id="main_btn">All</button>
+          <button class="btn nav-item mr-2 btn2" id="main_btn" >Active</button>
+          <button class="btn nav-item btn3 " id="main_btn">Inactive</button>
+        </div>
+      </div>
+      <!-- ////////////////////////////////////////////////// -->
+      <div class="container">
+        <div class=" d-lg-flex justify-content-between mt-4 mb-4">
+          <div class="item p-3 " id="active">
+            <div class="d-flex align-items-start">
+              <img src="assets/images/logo-devlens.svg" alt="" class="mr-2">
+               <div class="">
+                <h4 class="m-0 divs_head" > DevLens</h4>
+               <p class="text-secondary ">Quickly inspect page layouts and visualize element boundaries.</p>
+               </div>
+            </div>
+            <div class="d-flex justify-content-between align-items-center">
+              <button class=" item_btn p-1">Remove</button>
+              
+               <div class="switch d-flex">
+                <div class="switch_progress">
+                  <div class="circ "></div>
+                </div>
+                
+               </div>
+            </div>
+          </div>
+          <!-- ----------------------------------------- -->
+            <div class="item p-3 " id="active">
+            <div class="d-flex align-items-start">
+              <img src="assets/images/logo-style-spy.svg" alt="" class="mr-2">
+               <div class="">
+                <h4 class="m-0 divs_head"> StyleSpy</h4>
+               <p class="text-secondary ">Instantly analyze and copy CSS from any webpage element.</p>
+               </div>
+            </div>
+            <div class="d-flex justify-content-between align-items-center">
+              <button class=" item_btn p-1">Remove</button>
+              
+               <div class="switch d-flex">
+                <div class="switch_progress">
+                  <div class="circ "></div>
+                </div>
+                
+               </div>
+            </div>
+          </div>
+          <!-- ------------------------------------------ -->
+            <div class="item p-3 " id="inactive">
+            <div class="d-flex align-items-start">
+              <img src="assets/images/logo-speed-boost.svg" alt="" class="mr-2">
+               <div class="">
+                <h4 class="m-0 divs_head" > SpeedBoost</h4>
+               <p class="text-secondary ">Optimizes browser resource usage to accelerate page loading.</p>
+               </div>
+            </div>
+            <div class="d-flex justify-content-between align-items-center">
+              <button class=" item_btn p-1">Remove</button>
+              
+               <div class="switch d-flex">
+                <div class="switch_progress">
+                  <div class="circ "></div>
+                </div>
+                
+               </div>
+            </div>
+          </div>
+        </div>
+        <!-- ///////////////////////////////////// -->
+          <div class=" d-lg-flex justify-content-between  mt-4 mb-4">
+          <div class="item p-3 " id="active">
+            <div class="d-flex align-items-start">
+              <img src="assets/images/logo-json-wizard.svg" alt="" class="mr-2">
+               <div class="">
+                <h4 class="m-0 divs_head" > JSONWizard</h4>
+               <p class="text-secondary ">  Formats, validates, and prettifies JSON responses in-browser.</p>
+               </div>
+            </div>
+            <div class="d-flex justify-content-between align-items-center">
+              <button class=" item_btn p-1">Remove</button>
+              
+               <div class="switch d-flex">
+                <div class="switch_progress">
+                  <div class="circ "></div>
+                </div>
+                
+               </div>
+            </div>
+          </div>
+          <!-- ----------------------------------------- -->
+            <div class="item p-3 " id="active">
+            <div class="d-flex align-items-start">
+              <img src="assets/images/logo-tab-master-pro.svg" alt="" class="mr-2">
+               <div class="">
+                <h4 class="m-0 divs_head" > TabMaster Pro</h4>
+               <p class="text-secondary ">Organizes browser tabs into groups and sessions.</p>
+               </div>
+            </div>
+            <div class="d-flex justify-content-between align-items-center">
+              <button class=" item_btn p-1">Remove</button>
+              
+               <div class="switch d-flex">
+                <div class="switch_progress">
+                  <div class="circ "></div>
+                </div>
+                
+               </div>
+            </div>
+          </div>
+          <!-- ------------------------------------------ -->
+            <div class="item p-3 " id="inactive">
+            <div class="d-flex align-items-start">
+              <img src="assets/images/logo-viewport-buddy.svg" alt="" class="mr-2">
+               <div class="">
+                <h4 class="m-0 divs_head" > ViewportBuddy</h4>
+               <p class="text-secondary ">Simulates various screen resolutions directly within the browser.</p>
+               </div>
+            </div>
+            <div class="d-flex justify-content-between align-items-center">
+              <button class=" item_btn p-1">Remove</button>
+              
+               <div class="switch d-flex">
+                <div class="switch_progress">
+                  <div class="circ "></div>
+                </div>
+                
+               </div>
+            </div>
+          </div>
+        </div>
+        <!-- ///////////////////////////////////////////////////// -->
+          <div class=" d-lg-flex justify-content-between mt-4 mb-4">
+          <div class="item p-3 " id="active">
+            <div class="d-flex align-items-start">
+              <img src="assets/images/logo-markup-notes.svg" alt="" class="mr-2">
+               <div class="">
+                <h4 class="m-0 divs_head" > Markup Notes</h4>
+               <p class="text-secondary ">Enables annotation and notes directly onto webpages for collaborative debugging.</p>
+               </div>
+            </div>
+            <div class="d-flex justify-content-between align-items-center">
+              <button class=" item_btn p-1">Remove</button>
+              
+               <div class="switch d-flex">
+                <div class="switch_progress">
+                  <div class="circ "></div>
+                </div>
+                
+               </div>
+            </div>
+          </div>
+          <!-- ----------------------------------------- -->
+            <div class="item p-3 " id="inactive">
+            <div class="d-flex align-items-start">
+              <img src="assets/images/logo-grid-guides.svg" alt="" class="mr-2">
+               <div class="">
+                <h4 class="m-0 divs_head" > GridGuides</h4>
+               <p class="text-secondary "> Overlay customizable grids and alignment guides on any webpage.</p>
+               </div>
+            </div>
+            <div class="d-flex justify-content-between align-items-center">
+              <button class=" item_btn p-1">Remove</button>
+              
+               <div class="switch d-flex">
+                <div class="switch_progress">
+                  <div class="circ "></div>
+                </div>
+                
+               </div>
+            </div>
+          </div>
+          <!-- ------------------------------------------ -->
+            <div class="item p-3 " id="active">
+            <div class="d-flex align-items-start">
+              <img src="assets/images/logo-palette-picker.svg" alt="" class="mr-2">
+               <div class="">
+                <h4 class="m-0 divs_head" >Palette Picker</h4>
+               <p class="text-secondary ">Instantly extracts color palettes from any webpage.</p>
+               </div>
+            </div>
+            <div class="d-flex justify-content-between align-items-center">
+              <button class=" item_btn p-1">Remove</button>
+              
+               <div class="switch d-flex">
+                <div class="switch_progress">
+                  <div class="circ "></div>
+                </div>
+                
+               </div>
+            </div>
+          </div>
+        </div>
+        <!-- //////////////////////////////////////////////////////// -->
+          <div class=" d-lg-flex justify-content-between mt-4 mb-5">
+          <div class="item p-3 "id="active">
+            <div class="d-flex align-items-start">
+              <img src="assets/images/logo-link-checker.svg" alt="" class="mr-2">
+               <div class="">
+                <h4 class="m-0 divs_head" > LinkChecker</h4>
+               <p class="text-secondary ">Scans and highlights broken links on any page.</p>
+               </div>
+            </div>
+            <div class="d-flex justify-content-between align-items-center">
+              <button class=" item_btn p-1">Remove</button>
+              
+               <div class="switch d-flex">
+                <div class="switch_progress">
+                  <div class="circ "></div>
+                </div>
+                
+               </div>
+            </div>
+          </div>
+          <!-- ----------------------------------------- -->
+            <div class="item p-3 " id="inactive">
+            <div class="d-flex align-items-start">
+              <img src="assets/images/logo-dom-snapshot.svg" alt="" class="mr-2">
+               <div class="">
+                <h4 class="m-0 divs_head" >  DOM Snapshot</h4>
+               <p class="text-secondary ">Capture and export DOM structures quickly.</p>
+               </div>
+            </div>
+            <div class="d-flex justify-content-between align-items-center">
+              <button class=" item_btn p-1">Remove</button>
+              
+               <div class="switch d-flex">
+                <div class="switch_progress">
+                  <div class="circ "></div>
+                </div>
+                
+               </div>
+            </div>
+          </div>
+          <!-- ------------------------------------------ -->
+            <div class="item p-3 "id="active">
+            <div class="d-flex align-items-start">
+              <img src="assets/images/logo-console-plus.svg" alt="" class="mr-2">
+               <div class="">
+                <h4 class="m-0 divs_head"> ConsolePlus</h4>
+               <p class="text-secondary ">Enhanced developer console with advanced filtering and logging.</p>
+               </div>
+            </div>
+            <div class="d-flex justify-content-between align-items-center">
+              <button class=" item_btn p-1">Remove</button>
+              
+               <div class="switch d-flex">
+                <div class="switch_progress">
+                  <div class="circ "></div>
+                </div>
+                
+               </div>
+            </div>
+          </div>
+        </div>
+      </div>
+</div>
+  <script src="js/script.js"></script>
+  <script src="js/popper.min.js"></script>
+  <script src="js/jquery-3.7.1.min.js"></script>
+  <script src="js/bootstrap.js"></script>
+    </body>
+</html>

@@ -1,0 +1,136 @@
+*{
+    padding: 0;
+    margin:0;
+    box-sizing: border-box;
+    
+}
+.main-con{
+    padding-bottom:50px ;
+    background-color: hsl(227, 75%, 14%);
+}
+.head{
+    background-color: hsl(226, 25%, 17%);
+    border-radius: 15px;
+}
+.mode-btn{
+    background-color:hsl(225, 23%, 24%) ;
+}
+.btn1,.btn2,.btn3{
+    background-color: hsl(225, 23%, 24%);
+    color: white;
+   
+}
+.btn1:focus,.btn2:focus,.btn3:focus{
+ background-color: hsl(3, 86%, 64%);
+ color: black;
+}
+.item{
+    width: 32%;
+    border: .5px solid hsl(0, 0%, 78%);
+    border-radius: 20px;
+    background-color: hsl(226, 25%, 17%);
+    color: white;
+   
+}
+.item_btn{
+    background-color: transparent;
+    border-radius: 15px;
+    cursor: pointer;
+    border: .1px solid hsl(0, 0%, 94%);
+    color: hsl(0, 0%, 78%);
+}
+.item p{
+    font-size: 15px;
+}
+.item_btn:hover{
+    background-color: hsl(3, 86%, 64%);
+    color: hsl(227, 75%, 14%);
+    border:.1px solid hsl(3, 86%, 64%);
+}
+.switch{
+  
+    height: 25px;
+    width:18%;
+    background-color: hsl(226, 11%, 37%);
+    border-radius: 20px;
+    cursor: pointer;
+}
+.switch_progress{
+   
+    background-color: hsl(3, 86%, 64%);
+    width:100%;
+    height: 25px;
+    border-radius: 20px;
+    
+}
+.circ{
+    width: 23px;
+    height: 21px;
+    background-color: white;
+    border-radius: 50%;
+    margin-left: 52%;
+    margin-top: 2px;
+
+}
+
+
+@media (max-width:900px){
+    .item{
+        width: 97%;
+        margin-bottom: 30px;
+    }
+    .btn1,.btn2,.btn3{
+        width: 30%;
+        
+    }
+    .main_btns{
+        margin: auto;
+    }
+    .frist-txt{
+        text-align: center;
+    }
+}
+/* .switch{
+    position: relative;
+    display: inline-block;
+    width: 60px;
+    height: 34px;
+}
+.switch input{
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+.slider{
+    position: absolute;
+    cursor: pointer;
+    background-color:hsl(3, 86%, 64%) ;
+    border-radius: 34px;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    transition: .4s;
+}
+.slider::before{
+    position: absolute;
+    content: "";
+    height: 26px;
+    width: 26px;
+    left: 4px;
+    bottom: 4px;
+    background-color: white;
+    border-radius: 50%;
+    transition: .4s;
+}
+.slider::before:focus{
+    position: absolute;
+    content: "";
+    height: 26px;
+    width: 26px;
+    left: 20px;
+    bottom: 4px;
+    background-color: white;
+    border-radius: 50%;
+    transition: .4s;
+} */
